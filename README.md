@@ -1,9 +1,9 @@
 # Restaurant P&L Benchmarking
 ### What separates profitable restaurants, from 99 years of public chain P&Ls
 
-**Tools:** Python (pandas, matplotlib) · Excel (live-formula P&L model) · SEC EDGAR · FRED
+**Tools:** Python (pandas, matplotlib) · Excel (live-formula P&L model) · Tableau · SEC EDGAR · FRED
 
-**[Download the Excel P&L model](model/Restaurant_PL_Model.xlsx)**
+**[Interactive Tableau dashboard](https://public.tableau.com/app/profile/brandon.means/viz/RestaurantPLBenchmarkingWhatSeparatesProfitableRestaurants/RestaurantPLBenchmarkingWhatSeparatesProfitableRestaurants9publicchainsSEC10-Kdata)** · **[Download the Excel P&L model](model/Restaurant_PL_Model.xlsx)**
 
 ## The question
 What does a healthy restaurant P&L look like, what separates high-margin restaurants from low-margin ones, and how did 2020–2025 inflation change the math?
