@@ -1,0 +1,204 @@
+view,label,series,value
+P&L per sales dollar (latest year),BJ's,1 Food & beverage,25.2
+P&L per sales dollar (latest year),BJ's,2 Labor,36.1
+P&L per sales dollar (latest year),BJ's,3 Occupancy & other,23.2
+P&L per sales dollar (latest year),BJ's,4 Restaurant margin,15.5
+P&L per sales dollar (latest year),Cheesecake Factory,1 Food & beverage,21.7
+P&L per sales dollar (latest year),Cheesecake Factory,2 Labor,35.0
+P&L per sales dollar (latest year),Cheesecake Factory,3 Occupancy & other,27.0
+P&L per sales dollar (latest year),Cheesecake Factory,4 Restaurant margin,16.3
+P&L per sales dollar (latest year),Chipotle,1 Food & beverage,29.6
+P&L per sales dollar (latest year),Chipotle,2 Labor,25.1
+P&L per sales dollar (latest year),Chipotle,3 Occupancy & other,20.0
+P&L per sales dollar (latest year),Chipotle,4 Restaurant margin,25.4
+P&L per sales dollar (latest year),Darden,1 Food & beverage,30.6
+P&L per sales dollar (latest year),Darden,2 Labor,31.7
+P&L per sales dollar (latest year),Darden,3 Occupancy & other,16.1
+P&L per sales dollar (latest year),Darden,4 Restaurant margin,21.7
+P&L per sales dollar (latest year),Brinker,1 Food & beverage,25.9
+P&L per sales dollar (latest year),Brinker,2 Labor,31.5
+P&L per sales dollar (latest year),Brinker,3 Occupancy & other,24.8
+P&L per sales dollar (latest year),Brinker,4 Restaurant margin,17.8
+P&L per sales dollar (latest year),First Watch,1 Food & beverage,23.1
+P&L per sales dollar (latest year),First Watch,2 Labor,33.5
+P&L per sales dollar (latest year),First Watch,3 Occupancy & other,23.9
+P&L per sales dollar (latest year),First Watch,4 Restaurant margin,19.6
+P&L per sales dollar (latest year),Red Robin,1 Food & beverage,23.9
+P&L per sales dollar (latest year),Red Robin,2 Labor,36.8
+P&L per sales dollar (latest year),Red Robin,3 Occupancy & other,26.7
+P&L per sales dollar (latest year),Red Robin,4 Restaurant margin,12.7
+P&L per sales dollar (latest year),Shake Shack,1 Food & beverage,28.5
+P&L per sales dollar (latest year),Shake Shack,2 Labor,25.9
+P&L per sales dollar (latest year),Shake Shack,3 Occupancy & other,22.9
+P&L per sales dollar (latest year),Shake Shack,4 Restaurant margin,22.6
+P&L per sales dollar (latest year),Texas Roadhouse,1 Food & beverage,35.0
+P&L per sales dollar (latest year),Texas Roadhouse,2 Labor,33.2
+P&L per sales dollar (latest year),Texas Roadhouse,3 Occupancy & other,16.2
+P&L per sales dollar (latest year),Texas Roadhouse,4 Restaurant margin,15.5
+Restaurant margin by year,2015,BJ's,19.9
+Restaurant margin by year,2016,BJ's,19.3
+Restaurant margin by year,2017,BJ's,16.7
+Restaurant margin by year,2018,BJ's,17.4
+Restaurant margin by year,2019,BJ's,16.0
+Restaurant margin by year,2020,BJ's,7.2
+Restaurant margin by year,2021,BJ's,11.9
+Restaurant margin by year,2022,BJ's,11.3
+Restaurant margin by year,2023,BJ's,13.3
+Restaurant margin by year,2024,BJ's,14.4
+Restaurant margin by year,2025,BJ's,15.5
+Restaurant margin by year,2015,Cheesecake Factory,19.6
+Restaurant margin by year,2016,Cheesecake Factory,19.7
+Restaurant margin by year,2017,Cheesecake Factory,18.2
+Restaurant margin by year,2018,Cheesecake Factory,17.1
+Restaurant margin by year,2019,Cheesecake Factory,15.7
+Restaurant margin by year,2020,Cheesecake Factory,6.6
+Restaurant margin by year,2021,Cheesecake Factory,14.0
+Restaurant margin by year,2022,Cheesecake Factory,12.1
+Restaurant margin by year,2023,Cheesecake Factory,14.1
+Restaurant margin by year,2024,Cheesecake Factory,15.4
+Restaurant margin by year,2025,Cheesecake Factory,16.3
+Restaurant margin by year,2015,Chipotle,26.1
+Restaurant margin by year,2016,Chipotle,12.8
+Restaurant margin by year,2017,Chipotle,16.9
+Restaurant margin by year,2018,Chipotle,18.7
+Restaurant margin by year,2019,Chipotle,20.4
+Restaurant margin by year,2020,Chipotle,17.4
+Restaurant margin by year,2021,Chipotle,22.6
+Restaurant margin by year,2022,Chipotle,23.9
+Restaurant margin by year,2023,Chipotle,26.2
+Restaurant margin by year,2024,Chipotle,26.7
+Restaurant margin by year,2025,Chipotle,25.4
+Restaurant margin by year,2019,Darden,21.7
+Restaurant margin by year,2020,Darden,18.1
+Restaurant margin by year,2021,Darden,20.8
+Restaurant margin by year,2022,Darden,20.7
+Restaurant margin by year,2023,Darden,19.9
+Restaurant margin by year,2024,Darden,21.2
+Restaurant margin by year,2025,Darden,21.9
+Restaurant margin by year,2020,Brinker,11.2
+Restaurant margin by year,2021,Brinker,13.6
+Restaurant margin by year,2022,Brinker,11.0
+Restaurant margin by year,2023,Brinker,11.2
+Restaurant margin by year,2024,Brinker,13.3
+Restaurant margin by year,2025,Brinker,17.5
+Restaurant margin by year,2021,First Watch,20.0
+Restaurant margin by year,2022,First Watch,18.6
+Restaurant margin by year,2023,First Watch,20.9
+Restaurant margin by year,2024,First Watch,21.1
+Restaurant margin by year,2025,First Watch,19.6
+Restaurant margin by year,2015,Red Robin,22.3
+Restaurant margin by year,2016,Red Robin,20.4
+Restaurant margin by year,2017,Red Robin,20.4
+Restaurant margin by year,2018,Red Robin,19.0
+Restaurant margin by year,2019,Red Robin,17.9
+Restaurant margin by year,2020,Red Robin,6.9
+Restaurant margin by year,2021,Red Robin,14.3
+Restaurant margin by year,2022,Red Robin,13.0
+Restaurant margin by year,2023,Red Robin,12.9
+Restaurant margin by year,2024,Red Robin,10.8
+Restaurant margin by year,2025,Red Robin,12.7
+Restaurant margin by year,2015,Shake Shack,28.9
+Restaurant margin by year,2016,Shake Shack,28.3
+Restaurant margin by year,2017,Shake Shack,26.6
+Restaurant margin by year,2018,Shake Shack,25.3
+Restaurant margin by year,2019,Shake Shack,22.3
+Restaurant margin by year,2020,Shake Shack,14.1
+Restaurant margin by year,2021,Shake Shack,16.7
+Restaurant margin by year,2022,Shake Shack,17.4
+Restaurant margin by year,2023,Shake Shack,19.9
+Restaurant margin by year,2024,Shake Shack,21.3
+Restaurant margin by year,2025,Shake Shack,22.6
+Restaurant margin by year,2015,Texas Roadhouse,17.4
+Restaurant margin by year,2016,Texas Roadhouse,18.7
+Restaurant margin by year,2017,Texas Roadhouse,18.4
+Restaurant margin by year,2018,Texas Roadhouse,17.4
+Restaurant margin by year,2019,Texas Roadhouse,17.3
+Restaurant margin by year,2020,Texas Roadhouse,11.2
+Restaurant margin by year,2021,Texas Roadhouse,16.9
+Restaurant margin by year,2022,Texas Roadhouse,15.7
+Restaurant margin by year,2023,Texas Roadhouse,15.4
+Restaurant margin by year,2024,Texas Roadhouse,17.1
+Restaurant margin by year,2025,Texas Roadhouse,15.5
+Restaurant margin by year,2015,Median of chains,21.1
+Restaurant margin by year,2016,Median of chains,19.5
+Restaurant margin by year,2017,Median of chains,18.3
+Restaurant margin by year,2018,Median of chains,18.1
+Restaurant margin by year,2019,Median of chains,17.9
+Restaurant margin by year,2020,Median of chains,11.2
+Restaurant margin by year,2021,Median of chains,16.7
+Restaurant margin by year,2022,Median of chains,15.7
+Restaurant margin by year,2023,Median of chains,15.4
+Restaurant margin by year,2024,Median of chains,17.1
+Restaurant margin by year,2025,Median of chains,17.5
+Change since 2019 (points of sales),Red Robin,1 Food & beverage,0.3
+Change since 2019 (points of sales),Red Robin,2 Labor,1.3
+Change since 2019 (points of sales),Red Robin,3 Occupancy & other,3.5
+Change since 2019 (points of sales),Red Robin,4 Restaurant margin,-5.2
+Change since 2019 (points of sales),Texas Roadhouse,1 Food & beverage,2.7
+Change since 2019 (points of sales),Texas Roadhouse,2 Labor,0.1
+Change since 2019 (points of sales),Texas Roadhouse,3 Occupancy & other,-1.0
+Change since 2019 (points of sales),Texas Roadhouse,4 Restaurant margin,-1.8
+Change since 2019 (points of sales),BJ's,1 Food & beverage,-0.1
+Change since 2019 (points of sales),BJ's,2 Labor,-0.5
+Change since 2019 (points of sales),BJ's,3 Occupancy & other,1.2
+Change since 2019 (points of sales),BJ's,4 Restaurant margin,-0.5
+Change since 2019 (points of sales),Darden,1 Food & beverage,2.2
+Change since 2019 (points of sales),Darden,2 Labor,-0.9
+Change since 2019 (points of sales),Darden,3 Occupancy & other,-1.3
+Change since 2019 (points of sales),Darden,4 Restaurant margin,-0.1
+Change since 2019 (points of sales),Shake Shack,1 Food & beverage,-0.8
+Change since 2019 (points of sales),Shake Shack,2 Labor,-2.1
+Change since 2019 (points of sales),Shake Shack,3 Occupancy & other,2.5
+Change since 2019 (points of sales),Shake Shack,4 Restaurant margin,0.3
+Change since 2019 (points of sales),Cheesecake Factory,1 Food & beverage,-1.0
+Change since 2019 (points of sales),Cheesecake Factory,2 Labor,-1.2
+Change since 2019 (points of sales),Cheesecake Factory,3 Occupancy & other,1.6
+Change since 2019 (points of sales),Cheesecake Factory,4 Restaurant margin,0.6
+Change since 2019 (points of sales),Chipotle,1 Food & beverage,-3.5
+Change since 2019 (points of sales),Chipotle,2 Labor,-1.3
+Change since 2019 (points of sales),Chipotle,3 Occupancy & other,-0.2
+Change since 2019 (points of sales),Chipotle,4 Restaurant margin,4.9
+Prices vs costs (2019 = 100),2015,Menu prices,90.0
+Prices vs costs (2019 = 100),2015,Wholesale food costs,100.0
+Prices vs costs (2019 = 100),2015,Hospitality wages,86.5
+Prices vs costs (2019 = 100),2015,Overall inflation,92.7
+Prices vs costs (2019 = 100),2016,Menu prices,92.4
+Prices vs costs (2019 = 100),2016,Wholesale food costs,97.3
+Prices vs costs (2019 = 100),2016,Hospitality wages,89.9
+Prices vs costs (2019 = 100),2016,Overall inflation,93.9
+Prices vs costs (2019 = 100),2017,Menu prices,94.5
+Prices vs costs (2019 = 100),2017,Wholesale food costs,98.2
+Prices vs costs (2019 = 100),2017,Hospitality wages,93.5
+Prices vs costs (2019 = 100),2017,Overall inflation,95.9
+Prices vs costs (2019 = 100),2018,Menu prices,97.0
+Prices vs costs (2019 = 100),2018,Wholesale food costs,98.6
+Prices vs costs (2019 = 100),2018,Hospitality wages,96.5
+Prices vs costs (2019 = 100),2018,Overall inflation,98.2
+Prices vs costs (2019 = 100),2019,Menu prices,100.0
+Prices vs costs (2019 = 100),2019,Wholesale food costs,100.0
+Prices vs costs (2019 = 100),2019,Hospitality wages,100.0
+Prices vs costs (2019 = 100),2019,Overall inflation,100.0
+Prices vs costs (2019 = 100),2020,Menu prices,103.4
+Prices vs costs (2019 = 100),2020,Wholesale food costs,101.4
+Prices vs costs (2019 = 100),2020,Hospitality wages,103.3
+Prices vs costs (2019 = 100),2020,Overall inflation,101.3
+Prices vs costs (2019 = 100),2021,Menu prices,108.0
+Prices vs costs (2019 = 100),2021,Wholesale food costs,110.1
+Prices vs costs (2019 = 100),2021,Hospitality wages,111.2
+Prices vs costs (2019 = 100),2021,Overall inflation,106.0
+Prices vs costs (2019 = 100),2022,Menu prices,116.3
+Prices vs costs (2019 = 100),2022,Wholesale food costs,122.9
+Prices vs costs (2019 = 100),2022,Hospitality wages,121.5
+Prices vs costs (2019 = 100),2022,Overall inflation,114.5
+Prices vs costs (2019 = 100),2023,Menu prices,124.6
+Prices vs costs (2019 = 100),2023,Wholesale food costs,124.6
+Prices vs costs (2019 = 100),2023,Hospitality wages,128.0
+Prices vs costs (2019 = 100),2023,Overall inflation,119.2
+Prices vs costs (2019 = 100),2024,Menu prices,129.7
+Prices vs costs (2019 = 100),2024,Wholesale food costs,126.5
+Prices vs costs (2019 = 100),2024,Hospitality wages,133.0
+Prices vs costs (2019 = 100),2024,Overall inflation,122.7
+Prices vs costs (2019 = 100),2025,Menu prices,134.4
+Prices vs costs (2019 = 100),2025,Wholesale food costs,130.9
+Prices vs costs (2019 = 100),2025,Hospitality wages,137.9
+Prices vs costs (2019 = 100),2025,Overall inflation,125.9
