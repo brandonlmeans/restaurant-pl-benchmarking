@@ -1,0 +1,8 @@
+ticker,company,latest_fiscal_year,food_beverage_pp,labor_pp,occupancy_other_pp,restaurant_margin_pp,sales_growth_pct
+RRGB,Red Robin,2025,0.3,1.3,3.5,-5.2,-7.7
+TXRH,Texas Roadhouse,2025,2.7,0.1,-1.0,-1.8,113.9
+BJRI,BJ's Restaurants,2025,-0.1,-0.5,1.2,-0.5,20.5
+DRI,"Darden (Olive Garden, LongHorn)",2026,2.2,-0.9,-1.3,-0.1,55.2
+SHAK,Shake Shack,2025,-0.8,-2.1,2.5,0.3,142.1
+CAKE,Cheesecake Factory,2025,-1.0,-1.2,1.6,0.6,51.1
+CMG,Chipotle,2025,-3.5,-1.3,-0.2,4.9,113.5
